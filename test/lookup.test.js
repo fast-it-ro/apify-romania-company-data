@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { isValidCui, normalizeCui } from '../src/cui.js';
-import { lookupOne } from '../src/lookup.js';
+import { checkOnly, lookupOne } from '../src/lookup.js';
 
 const res = (status, body) => async () => ({ status, json: async () => body });
 
@@ -29,4 +29,9 @@ test('not found continues, quota stops', async () => {
     assert.equal((await lookupOne('19', 'k', { fetchImpl: res(404, { error: 'not_found', message: 'x' }) })).stop, false);
     assert.equal((await lookupOne('19', 'k', { fetchImpl: res(429, { error: 'quota_exceeded', message: 'x' }) })).stop, true);
     assert.equal((await lookupOne('19', 'k', { fetchImpl: res(401, { error: 'invalid_key' }) })).stop, true);
+});
+
+test('offline check without key', () => {
+    assert.equal(checkOnly('RO14399840').status, 'valid_cui');
+    assert.equal(checkOnly('14399841').status, 'invalid_cui');
 });

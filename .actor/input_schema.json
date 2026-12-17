@@ -8,15 +8,19 @@
       "type": "array",
       "editor": "stringList",
       "description": "Romanian fiscal codes (CUI/CIF), with or without the RO prefix. One company per entry.",
-      "prefill": ["RO14399840"]
+      "prefill": [
+        "RO14399840"
+      ]
     },
     "apiKey": {
       "title": "MentorSync API key",
       "type": "string",
       "editor": "textfield",
       "isSecret": true,
-      "description": "Your key from https://mentorsync.ro/date-firme (ms_ followed by 40 hex characters). Each valid CUI uses one lookup of the key's monthly limit."
+      "description": "Your key from https://mentorsync.ro/date-firme#cheie (free, by e-mail, 100 lookups a month; ms_ followed by 40 hex characters). Each valid CUI uses one lookup. Without a key, the actor only checks each CUI's format and control digit."
     }
   },
-  "required": ["cuis", "apiKey"]
+  "required": [
+    "cuis"
+  ]
 }

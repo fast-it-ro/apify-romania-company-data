@@ -16,7 +16,7 @@ Data comes from ANAF's public VAT-payer service, through the [MentorSync Date Fi
 ## Input
 
 - **CUIs**: one per line, with or without `RO`, e.g. `RO14399840`
-- **MentorSync API key**: ask for one at https://mentorsync.ro/date-firme. Each valid CUI uses one lookup of the key's monthly limit (100 a month).
+- **MentorSync API key** (optional): get a free one by e-mail at https://mentorsync.ro/date-firme#cheie (100 lookups a month). Each valid CUI uses one lookup. **Without a key**, the actor only checks each CUI's format and control digit (`valid_cui` / `invalid_cui`), at no cost.
 
 CUIs with a wrong control digit are refused before any lookup and use nothing. Duplicates are looked up once.
 
@@ -27,6 +27,7 @@ One dataset item per CUI, with `status`:
 | status | meaning |
 |---|---|
 | `found` | the company data is in the item |
+| `valid_cui` | no key given: the CUI is well formed (company not looked up) |
 | `invalid_cui` | wrong format or control digit |
 | `not_found` | ANAF has no company with this CUI |
 | `quota_exceeded` | the key's monthly limit is used up; the run stops |

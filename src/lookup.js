@@ -1,5 +1,13 @@
 import { isValidCui, normalizeCui } from './cui.js';
 
+/** Offline result for one entry, used when no key is given. */
+export function checkOnly(input) {
+    const cui = normalizeCui(input);
+    return isValidCui(cui)
+        ? { input, cui, status: 'valid_cui' }
+        : { input, status: 'invalid_cui', error: 'Wrong format or control digit.' };
+}
+
 export const API_URL = 'https://api.mentorsync.ro/v1';
 
 /**
