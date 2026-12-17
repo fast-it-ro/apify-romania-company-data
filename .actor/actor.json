@@ -2,10 +2,13 @@
   "actorSpecification": 1,
   "name": "romania-company-data-anaf",
   "title": "Romania Company Data by CUI (ANAF)",
-  "description": "Official ANAF data for Romanian companies by CUI (fiscal code): name, trade register number, address, CAEN, VAT status, e-Factura registration, inactive or deleted status.",
+  "description": "Official ANAF data for Romanian companies by CUI (fiscal code): name, trade register number, address, CAEN, VAT status, e-Factura registration, inactive or deleted status. Checks CUIs offline without a key.",
   "version": "1.0",
   "buildTag": "latest",
   "input": "./input_schema.json",
-  "storages": { "dataset": "./dataset_schema.json" },
-  "dockerfile": "../Dockerfile"
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "output": "./output_schema.json"
 }

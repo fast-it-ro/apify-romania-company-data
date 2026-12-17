@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Romania Company Data output",
+  "properties": {
+    "companies": {
+      "type": "string",
+      "title": "Companies",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
