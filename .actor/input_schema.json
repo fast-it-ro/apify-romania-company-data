@@ -1,0 +1,22 @@
+{
+  "title": "Romania Company Data by CUI",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "cuis": {
+      "title": "CUIs",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Romanian fiscal codes (CUI/CIF), with or without the RO prefix. One company per entry.",
+      "prefill": ["RO14399840"]
+    },
+    "apiKey": {
+      "title": "MentorSync API key",
+      "type": "string",
+      "editor": "textfield",
+      "isSecret": true,
+      "description": "Your key from https://mentorsync.ro/date-firme (ms_ followed by 40 hex characters). Each valid CUI uses one lookup of the key's monthly limit."
+    }
+  },
+  "required": ["cuis", "apiKey"]
+}

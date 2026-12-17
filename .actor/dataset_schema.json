@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Companies",
+      "transformation": { "fields": ["input", "status", "cui", "vat_code", "name", "trade_register", "caen", "vat_payer", "e_invoice_registered", "inactive", "deleted", "address", "error"] },
+      "display": { "component": "table" }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "romania-company-data-anaf",
+  "version": "1.0.0",
+  "description": "Apify actor: Romanian company data by CUI from ANAF, through the MentorSync Date Firme API.",
+  "type": "module",
+  "main": "src/main.js",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node src/main.js", "test": "node --test test/*.test.js" },
+  "dependencies": { "apify": "^3.4.0" }
+}
