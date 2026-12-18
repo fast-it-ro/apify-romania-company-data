@@ -58,7 +58,7 @@ Example item:
 ## Other ways to use the same data
 
 - REST API: `GET https://api.mentorsync.ro/v1/firme/{cui}`
-- PHP: `composer require mentorsync/date-firme`
+- PHP: `composer require fast-it/date-firme`
 - n8n: community node `n8n-nodes-date-firme`
-- AI assistants: MCP server `https://api.mentorsync.ro/mcp` (`ro.mentorsync/date-firme` in the MCP Registry)
+- AI assistants: MCP server `https://api.mentorsync.ro/mcp` (`ro.fast-it/date-firme` in the MCP Registry)
 - WooCommerce checkout: plugin "Facturare pe firmă cu CUI din ANAF"
